@@ -35,6 +35,7 @@ int main() {
             printf("X[%d] = 1\n", i);
         }
     }
+    free(X);
  
     return 0;
 }
